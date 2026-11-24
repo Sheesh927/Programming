@@ -1,0 +1,6 @@
+print('BPA Meeting')
+print()
+print('Tuesday after school')
+print('Bring your laptop')
+print()
+print('See you there!')

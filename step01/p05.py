@@ -1,0 +1,5 @@
+print('-' * 24)
+print('Name:      Jordan Lee')
+print('Grade:     11')
+print('Program:   Software Eng')
+print('-' * 24)
