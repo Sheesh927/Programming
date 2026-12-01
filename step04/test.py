@@ -1,7 +1,9 @@
-total = 0
+answer = 'yes'
+rounds = 0
 
-for number in range(1, 6):
-    total = total + number
-    print(f'Added {number}, total is now {total}')
+while answer == 'yes':
+    rounds = rounds + 1
+    print(f'Playing round {rounds}...')
+    answer = input('Play again? (yes/no): ').lower()
 
-print(f'Final total: {total}')
+print(f'Thanks for playing {rounds} rounds.')
