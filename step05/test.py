@@ -38,3 +38,85 @@ def letter_grade(score):
 
 for score in [50, 73, 91, 79, 64]:
     print(f'{score}: {letter_grade(score)}')
+
+
+def calculate_total(price, quantity):
+    """Purpose: work out the cost of an order.
+    Parameters: price (float) - price of one item
+                quantity (int) - how many items
+    Returns: the total cost (float)
+    """
+    return price * quantity
+
+def main():
+    """Purpose: run the program. Parameters: none. Returns: nothing"""
+    # Input
+    price = float(input("Price: "))
+    quantity = int(input("Quantity: "))
+    # Processing
+    total = calculate_total(price, quantity)
+    # Output
+    print(f"Total: ${total:.2f}")
+
+# Start the program
+if __name__ == "__main__": 
+    main()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
