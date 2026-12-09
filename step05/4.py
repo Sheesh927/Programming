@@ -1,11 +1,10 @@
-def avg_three(a, b, c):
-    return (a + b + c) / 3 
-    
+def average_of_three(a, b, c):
 
+    return (a + b + c) / 3
 
+s1 = float(input("Score 1: "))
+s2 = float(input("Score 2: "))
+s3 = float(input("Score 3: "))
 
-
-a = int(input('Score 1: '))
-b = int(input('Score 2: '))
-c = int(input('Score 3: '))
-print(f'Average: {avg_three}')
+avg = average_of_three(s1, s2, s3)
+print(f"Average: {avg:.1f}")
